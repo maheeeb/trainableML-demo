@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Smart Vision Trainer</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="dist/build.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>Vision Trainer</h1>
+            <p>Train your own machine learning model with just a webcam</p>
+        </header>
+
+        <main class="main-content">
+            <!-- Column 1: Webcam -->
+            <section class="column">
+                <div class="webcam-section">
+                    <h2><i class="fas fa-video"></i> Camera View</h2>
+                    <div class="webcam-container">
+                        <div class="webcam-overlay"></div>
+                    </div>
+                    <div id="webcam-status" class="loading">Initializing camera...</div>
+                </div>
+            </section>
+
+            <!-- Column 2: Training Classes -->
+            <section class="column">
+                <div class="training-section">
+                    <h2><i class="fas fa-graduation-cap"></i> Training Classes</h2>
+                    <div class="training-classes" id="training-classes">
+                        <!-- Training class cards will be dynamically generated -->
+                    </div>
+                </div>
+            </section>
+
+            <!-- Column 3: Results -->
+            <section class="column">
+                <div class="results-section">
+                    <h2><i class="fas fa-chart-bar"></i> Results</h2>
+                    <div class="prediction-display">
+                        <div class="current-prediction">
+                            <h3>Current Prediction</h3>
+                            <div class="prediction-result">
+                                <div class="predicted-class">No prediction yet</div>
+                                <div class="predicted-confidence">0%</div>
+                            </div>
+                        </div>
+                        <div class="confidence-chart" id="confidence-chart">
+                            <!-- Confidence bars for all classes will be shown here -->
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <div class="instructions">
+            <h3><i class="fas fa-info-circle"></i> How to Use</h3>
+            <ul>
+                <li>Rename each class to give it a meaningful name</li>
+                <li>Hold the "Train" button while showing examples to the camera</li>
+                <li>Add at least 10 examples per class for better accuracy</li>
+                <li>Watch the confidence bars to see live predictions</li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>
